@@ -1,0 +1,1 @@
+Here you'll find information about Hardware Requirements and integration. 
